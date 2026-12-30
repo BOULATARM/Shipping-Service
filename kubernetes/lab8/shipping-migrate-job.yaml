@@ -9,7 +9,7 @@ spec:
       restartPolicy: Never
       containers:
         - name: migrate
-          image: dsbd-shipping:lab8
+          image: mouadboulatar/dsbd-shipping:1.0.0
           imagePullPolicy: IfNotPresent
           command: ["python", "manage.py", "migrate", "--noinput"]
           env:

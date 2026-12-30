@@ -1,17 +1,47 @@
-.venv/
-venv/
-__pycache__/
-*.pyc
-*.pyo
-*.sqlite3
-*.sqlite3-*
-db.sqlite3
-.env
-.env.*
-!.env.example
+# Git
 .git/
 .gitignore
+
+# Python
+.venv/
+venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
 .pytest_cache/
+
+# Environment variables
+.env
+.env.*
+
+# Local databases
+*.sqlite3
+*.sqlite3-*
+*.db
+
+# Sensitive files
+**/*.key
+**/*.pem
+**/*.p12
+**/*.pfx
+**/*.crt
+**/*.csr
+**/*.srl
+**/*.dump
+**/*.log
+
+# Runtime data
+runtime-data/
+docker-backups/
+
+# IDE and operating system
 .vscode/
 .idea/
-*.log
+.DS_Store
+Thumbs.db
+
+# Deployment and documentation
+docs/
+kubernetes/
+scripts/
+README.md

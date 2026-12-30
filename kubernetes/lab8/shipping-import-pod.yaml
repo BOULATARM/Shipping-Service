@@ -6,7 +6,7 @@ spec:
   restartPolicy: Never
   containers:
     - name: importer
-      image: dsbd-shipping:lab8
+      image: mouadboulatar/dsbd-shipping:1.0.0
       imagePullPolicy: IfNotPresent
       command: ["sleep", "3600"]
       env:

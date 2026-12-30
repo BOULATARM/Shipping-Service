@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         - name: shipping
-          image: dsbd-shipping:lab9-mtls
+          image: mouadboulatar/dsbd-shipping:1.0.0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 9192

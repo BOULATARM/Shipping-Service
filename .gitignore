@@ -1,18 +1,38 @@
+# Python
 .venv/
 venv/
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
+
+# Environment variables
 .env
 .env.*
 !.env.example
+
+# Local databases
 *.sqlite3
-.pytest_cache/
+*.sqlite3-*
+*.db
+
+# Private keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.csr
+*.srl
+
+# Backups and runtime data
+*.dump
+*.log
+docker-backups/
+runtime-data/
+
+# IDE and operating system
 .vscode/
 .idea/
-
-docker-backups/
-
-runtime-data/
-*.sqlite3-journal
-*.sqlite3-wal
-*.sqlite3-shm
+.DS_Store
+Thumbs.db
