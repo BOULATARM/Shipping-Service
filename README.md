@@ -415,3 +415,18 @@ other business microservices or shared infrastructure components.
 ---
 
 Developed by Mouad Boulatar as part of the semester Microservices project.
+
+## Integration Contracts
+
+The following documents define the service interfaces
+and integration requirements:
+
+| Contract | Description |
+|---|---|
+| [REST API](docs/API_CONTRACT.md) | Endpoints and shipment lifecycle |
+| [Security](docs/SECURITY_CONTRACT.md) | User JWT, technical JWT and mTLS |
+| [RabbitMQ](docs/RABBITMQ_CONTRACT.md) | PaymentCompleted, ACK, DLQ and idempotence |
+| [Kafka Events](docs/EVENTS.md) | Event schemas and publication behavior |
+
+The actual Order and Payment integrations remain
+subject to collective validation.
